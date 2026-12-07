@@ -1,0 +1,23 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+[transformers] MXFP4 quantization requires the `kernels` package: Please install a compatible version (0.18.2 <= version < 0.19.0), e.g. `pip install kernels==0.18.2`We will default to dequantizing the model to bf16.
+
+Fetching 3 files:   0%|          | 0/3 [00:00<?, ?it/s]
+Fetching 3 files:  33%|███▎      | 1/3 [00:57<01:55, 57.90s/it]
+Fetching 3 files: 100%|██████████| 3/3 [00:57<00:00, 19.30s/it]
+
+Loading weights:   0%|          | 0/411 [00:00<?, ?it/s]
+Loading weights:   0%|          | 2/411 [00:00<00:21, 19.13it/s]
+Loading weights:   1%|          | 5/411 [00:00<00:49,  8.19it/s]
+Loading weights:   5%|▌         | 22/411 [00:00<00:12, 31.72it/s]
+Loading weights:   9%|▉         | 39/411 [00:01<00:08, 43.56it/s]
+Loading weights:  11%|█         | 44/411 [00:01<00:08, 40.98it/s]
+Loading weights:  14%|█▎        | 56/411 [00:01<00:07, 49.07it/s]
+Loading weights:  15%|█▌        | 62/411 [00:01<00:07, 47.03it/s]
+Loading weights:  18%|█▊        | 73/411 [00:01<00:06, 51.95it/s]
+Loading weights:  19%|█▉        | 79/411 [00:01<00:06, 47.77it/s]
+Loading weights:  22%|██▏       | 90/411 [00:02<00:06, 53.39it/s]
+Loading weights:  43%|████▎     | 177/411 [00:02<00:01, 217.84it/s]
+Loading weights:  67%|██████▋   | 277/411 [00:02<00:00, 391.55it/s]
+Loading weights:  84%|████████▍ | 347/411 [00:02<00:00, 410.97it/s]
+Loading weights:  96%|█████████▋| 396/411 [00:02<00:00, 426.87it/s]
+Loading weights: 100%|██████████| 411/411 [00:02<00:00, 161.51it/s]

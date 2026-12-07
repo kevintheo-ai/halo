@@ -1,0 +1,5 @@
+# ttab/ holds command-line tools: printing the result is their interface.
+extend = "../pyproject.toml"
+
+[lint.per-file-ignores]
+"*.py" = ["T201"]

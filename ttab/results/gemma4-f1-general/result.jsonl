@@ -1,0 +1,1 @@
+{"model": "google/gemma-4-26B-A4B-it", "adapter": "/mnt/halo/ckpt/gemma4-f1/checkpoint-94", "mmlu": {"items": 300, "accuracy": 0.8433}, "gsm8k": {"items": 100, "accuracy": 0.95}, "seconds": 1618.9}

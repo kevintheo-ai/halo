@@ -1,0 +1,92 @@
+[
+ {
+  "name": "gemma4-26b-base",
+  "model": "google/gemma-4-26B-A4B-it",
+  "bacc": 0.5275,
+  "ci95": [
+   0.4721,
+   0.5898
+  ],
+  "mcc": 0.0601,
+  "auroc": 0.5777,
+  "confusion": {
+   "tp": 218,
+   "fp": 32,
+   "tn": 6,
+   "fn": 25
+  },
+  "3_seeds_equal": true
+ },
+ {
+  "name": "gpt-oss-20b-base",
+  "model": "openai/gpt-oss-20b",
+  "bacc": 0.4922,
+  "ci95": [
+   0.4536,
+   0.5231
+  ],
+  "mcc": -0.0275,
+  "auroc": 0.5382,
+  "confusion": {
+   "tp": 9,
+   "fp": 2,
+   "tn": 36,
+   "fn": 234
+  },
+  "3_seeds_equal": true
+ },
+ {
+  "name": "ministral3-14b-base",
+  "model": "mistralai/Ministral-3-14B-Instruct-2512-BF16",
+  "bacc": 0.4856,
+  "ci95": [
+   0.4748,
+   0.4957
+  ],
+  "mcc": -0.0632,
+  "auroc": 0.4404,
+  "confusion": {
+   "tp": 236,
+   "fp": 38,
+   "tn": 0,
+   "fn": 7
+  },
+  "3_seeds_equal": true
+ },
+ {
+  "name": "qwen35-9b-base",
+  "model": "Qwen/Qwen3.5-9B",
+  "bacc": 0.4798,
+  "ci95": [
+   0.4402,
+   0.5324
+  ],
+  "mcc": -0.0435,
+  "auroc": 0.4947,
+  "confusion": {
+   "tp": 214,
+   "fp": 35,
+   "tn": 3,
+   "fn": 29
+  },
+  "3_seeds_equal": true
+ },
+ {
+  "name": "nemotron35-lightning-base",
+  "model": "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16",
+  "bacc": 0.5919,
+  "ci95": [
+   0.5086,
+   0.6755
+  ],
+  "mcc": 0.1274,
+  "auroc": 0.6096,
+  "confusion": {
+   "tp": 147,
+   "fp": 16,
+   "tn": 22,
+   "fn": 96
+  },
+  "3_seeds_equal": true
+ }
+]

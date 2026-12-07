@@ -1,0 +1,232 @@
+_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 147807, 'num_attended_tokens_seen': '2.594e+06', 'entropy': '0.06282', 'mean_token_accuracy': '0.9619', 'epoch': '1.448'}
+
+ 72%|███████▏  | 81/112 [05:06<02:02,  3.94s/it]
+ 73%|███████▎  | 82/112 [05:10<01:54,  3.82s/it]
+                                                
+{'loss': '0.0642', 'grad_norm': '0.1949', 'learning_rate': '4.222e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 149517, 'num_attended_tokens_seen': '2.626e+06', 'entropy': '0.06282', 'mean_token_accuracy': '0.9637', 'epoch': '1.466'}
+
+ 73%|███████▎  | 82/112 [05:10<01:54,  3.82s/it]
+ 74%|███████▍  | 83/112 [05:13<01:48,  3.73s/it]
+                                                
+{'loss': '0.06198', 'grad_norm': '0.1032', 'learning_rate': '3.974e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 151623, 'num_attended_tokens_seen': '2.659e+06', 'entropy': '0.05979', 'mean_token_accuracy': '0.9658', 'epoch': '1.484'}
+
+ 74%|███████▍  | 83/112 [05:13<01:48,  3.73s/it]
+ 75%|███████▌  | 84/112 [05:17<01:42,  3.67s/it]
+                                                
+{'loss': '0.06172', 'grad_norm': '0.2178', 'learning_rate': '3.731e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 153324, 'num_attended_tokens_seen': '2.691e+06', 'entropy': '0.06199', 'mean_token_accuracy': '0.9641', 'epoch': '1.502'}
+
+ 75%|███████▌  | 84/112 [05:17<01:42,  3.67s/it]
+ 76%|███████▌  | 85/112 [05:20<01:37,  3.60s/it]
+                                                
+{'loss': '0.06085', 'grad_norm': '0.1146', 'learning_rate': '3.494e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 155286, 'num_attended_tokens_seen': '2.724e+06', 'entropy': '0.06078', 'mean_token_accuracy': '0.9648', 'epoch': '1.52'}
+
+ 76%|███████▌  | 85/112 [05:20<01:37,  3.60s/it]
+ 77%|███████▋  | 86/112 [05:24<01:31,  3.52s/it]
+                                                
+{'loss': '0.05525', 'grad_norm': '0.1497', 'learning_rate': '3.263e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 157095, 'num_attended_tokens_seen': '2.756e+06', 'entropy': '0.05968', 'mean_token_accuracy': '0.9746', 'epoch': '1.538'}
+
+ 77%|███████▋  | 86/112 [05:24<01:31,  3.52s/it]
+ 78%|███████▊  | 87/112 [05:27<01:28,  3.54s/it]
+                                                
+{'loss': '0.05837', 'grad_norm': '0.6476', 'learning_rate': '3.039e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 159066, 'num_attended_tokens_seen': '2.789e+06', 'entropy': '0.0608', 'mean_token_accuracy': '0.9706', 'epoch': '1.556'}
+
+ 78%|███████▊  | 87/112 [05:27<01:28,  3.54s/it]
+ 79%|███████▊  | 88/112 [05:31<01:24,  3.51s/it]
+                                                
+{'loss': '0.06499', 'grad_norm': '0.1201', 'learning_rate': '2.821e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 161037, 'num_attended_tokens_seen': '2.821e+06', 'entropy': '0.06067', 'mean_token_accuracy': '0.966', 'epoch': '1.574'}
+
+ 79%|███████▊  | 88/112 [05:31<01:24,  3.51s/it]
+ 79%|███████▉  | 89/112 [05:34<01:20,  3.49s/it]
+                                                
+{'loss': '0.05524', 'grad_norm': '0.07162', 'learning_rate': '2.61e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 163062, 'num_attended_tokens_seen': '2.854e+06', 'entropy': '0.05562', 'mean_token_accuracy': '0.9684', 'epoch': '1.592'}
+
+ 79%|███████▉  | 89/112 [05:34<01:20,  3.49s/it]
+ 80%|████████  | 90/112 [05:38<01:17,  3.51s/it]
+                                                
+{'loss': '0.05845', 'grad_norm': '0.09081', 'learning_rate': '2.406e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 164952, 'num_attended_tokens_seen': '2.886e+06', 'entropy': '0.06172', 'mean_token_accuracy': '0.9677', 'epoch': '1.61'}
+
+ 80%|████████  | 90/112 [05:38<01:17,  3.51s/it]
+ 81%|████████▏ | 91/112 [05:41<01:14,  3.52s/it]
+                                                
+{'loss': '0.05951', 'grad_norm': '0.1248', 'learning_rate': '2.209e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 166941, 'num_attended_tokens_seen': '2.919e+06', 'entropy': '0.05969', 'mean_token_accuracy': '0.9718', 'epoch': '1.628'}
+
+ 81%|████████▏ | 91/112 [05:41<01:14,  3.52s/it]
+ 82%|████████▏ | 92/112 [05:45<01:09,  3.46s/it]
+                                                
+{'loss': '0.05488', 'grad_norm': '0.2255', 'learning_rate': '2.02e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 168624, 'num_attended_tokens_seen': '2.951e+06', 'entropy': '0.06069', 'mean_token_accuracy': '0.9733', 'epoch': '1.646'}
+
+ 82%|████████▏ | 92/112 [05:45<01:09,  3.46s/it]
+ 83%|████████▎ | 93/112 [05:48<01:05,  3.45s/it]
+                                                
+{'loss': '0.05527', 'grad_norm': '0.1045', 'learning_rate': '1.838e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 170451, 'num_attended_tokens_seen': '2.984e+06', 'entropy': '0.06152', 'mean_token_accuracy': '0.9737', 'epoch': '1.664'}
+
+ 83%|████████▎ | 93/112 [05:48<01:05,  3.45s/it]
+ 84%|████████▍ | 94/112 [05:51<01:01,  3.43s/it]
+                                                
+{'loss': '0.06407', 'grad_norm': '10.94', 'learning_rate': '1.664e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 172179, 'num_attended_tokens_seen': '3.017e+06', 'entropy': '0.06227', 'mean_token_accuracy': '0.9606', 'epoch': '1.682'}
+
+ 84%|████████▍ | 94/112 [05:51<01:01,  3.43s/it]
+ 85%|████████▍ | 95/112 [05:55<00:58,  3.44s/it]
+                                                
+{'loss': '0.05681', 'grad_norm': '0.1087', 'learning_rate': '1.498e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 173880, 'num_attended_tokens_seen': '3.049e+06', 'entropy': '0.05892', 'mean_token_accuracy': '0.9677', 'epoch': '1.7'}
+
+ 85%|████████▍ | 95/112 [05:55<00:58,  3.44s/it]
+ 86%|████████▌ | 96/112 [05:58<00:54,  3.43s/it]
+                                                
+{'loss': '0.06186', 'grad_norm': '0.104', 'learning_rate': '1.34e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 175599, 'num_attended_tokens_seen': '3.082e+06', 'entropy': '0.05832', 'mean_token_accuracy': '0.9668', 'epoch': '1.717'}
+
+ 86%|████████▌ | 96/112 [05:58<00:54,  3.43s/it]
+ 87%|████████▋ | 97/112 [06:02<00:51,  3.44s/it]
+                                                
+{'loss': '0.05013', 'grad_norm': '0.1163', 'learning_rate': '1.19e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 177813, 'num_attended_tokens_seen': '3.114e+06', 'entropy': '0.05736', 'mean_token_accuracy': '0.9734', 'epoch': '1.735'}
+
+ 87%|████████▋ | 97/112 [06:02<00:51,  3.44s/it]
+ 88%|████████▊ | 98/112 [06:05<00:48,  3.47s/it]
+                                                
+{'loss': '0.06039', 'grad_norm': '0.1403', 'learning_rate': '1.048e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 179532, 'num_attended_tokens_seen': '3.147e+06', 'entropy': '0.05618', 'mean_token_accuracy': '0.9686', 'epoch': '1.753'}
+
+ 88%|████████▊ | 98/112 [06:05<00:48,  3.47s/it]
+ 88%|████████▊ | 99/112 [06:09<00:45,  3.47s/it]
+                                                
+{'loss': '0.06502', 'grad_norm': '0.1107', 'learning_rate': '9.153e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 181656, 'num_attended_tokens_seen': '3.179e+06', 'entropy': '0.06122', 'mean_token_accuracy': '0.9576', 'epoch': '1.771'}
+
+ 88%|████████▊ | 99/112 [06:09<00:45,  3.47s/it]
+ 89%|████████▉ | 100/112 [06:12<00:40,  3.38s/it]
+                                                 
+{'loss': '0.0573', 'grad_norm': '0.1361', 'learning_rate': '7.909e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 183411, 'num_attended_tokens_seen': '3.21e+06', 'entropy': '0.05721', 'mean_token_accuracy': '0.9698', 'epoch': '1.789'}
+
+ 89%|████████▉ | 100/112 [06:12<00:40,  3.38s/it][INFO|trainer.py:2957] 2026-12-06 23:42:54,740 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:2959] 2026-12-06 23:42:54,740 >>   Num examples = 10
+[INFO|trainer.py:2962] 2026-12-06 23:42:54,740 >>   Batch size = 1
+
+
+  0%|          | 0/10 [00:00<?, ?it/s][A
+
+ 20%|██        | 2/10 [00:00<00:00, 14.50it/s][A
+
+ 40%|████      | 4/10 [00:00<00:00,  9.09it/s][A
+
+ 60%|██████    | 6/10 [00:00<00:00,  8.16it/s][A
+
+ 70%|███████   | 7/10 [00:00<00:00,  7.63it/s][A
+
+ 80%|████████  | 8/10 [00:01<00:00,  7.26it/s][A
+
+ 90%|█████████ | 9/10 [00:01<00:00,  7.02it/s][A
+                                                 
+
+                                              
+[A{'eval_loss': '0.06005', 'eval_model_preparation_time': '0.0189', 'eval_runtime': '1.387', 'eval_samples_per_second': '7.209', 'eval_steps_per_second': '7.209', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 183411, 'eval_num_attended_tokens_seen': '3.21e+06', 'eval_entropy': '0.05874', 'eval_mean_token_accuracy': '0.9693', 'epoch': '1.789'}
+
+ 89%|████████▉ | 100/112 [06:13<00:40,  3.38s/it]
+
+100%|██████████| 10/10 [00:01<00:00,  7.02it/s][A
+
+                                               [A
+ 90%|█████████ | 101/112 [06:17<00:41,  3.80s/it]
+                                                 
+{'loss': '0.0607', 'grad_norm': '0.133', 'learning_rate': '6.753e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 185274, 'num_attended_tokens_seen': '3.242e+06', 'entropy': '0.05814', 'mean_token_accuracy': '0.9635', 'epoch': '1.807'}
+
+ 90%|█████████ | 101/112 [06:17<00:41,  3.80s/it]
+ 91%|█████████ | 102/112 [06:20<00:37,  3.72s/it]
+                                                 
+{'loss': '0.06161', 'grad_norm': '0.2284', 'learning_rate': '5.685e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 187038, 'num_attended_tokens_seen': '3.275e+06', 'entropy': '0.05888', 'mean_token_accuracy': '0.9722', 'epoch': '1.825'}
+
+ 91%|█████████ | 102/112 [06:20<00:37,  3.72s/it]
+ 92%|█████████▏| 103/112 [06:24<00:32,  3.58s/it]
+                                                 
+{'loss': '0.06165', 'grad_norm': '0.1326', 'learning_rate': '4.706e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 188982, 'num_attended_tokens_seen': '3.305e+06', 'entropy': '0.0548', 'mean_token_accuracy': '0.9697', 'epoch': '1.843'}
+
+ 92%|█████████▏| 103/112 [06:24<00:32,  3.58s/it]
+ 93%|█████████▎| 104/112 [06:27<00:28,  3.55s/it]
+                                                 
+{'loss': '0.05917', 'grad_norm': '0.1081', 'learning_rate': '3.817e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 190746, 'num_attended_tokens_seen': '3.338e+06', 'entropy': '0.05696', 'mean_token_accuracy': '0.9722', 'epoch': '1.861'}
+
+ 93%|█████████▎| 104/112 [06:27<00:28,  3.55s/it]
+ 94%|█████████▍| 105/112 [06:30<00:24,  3.50s/it]
+                                                 
+{'loss': '0.05499', 'grad_norm': '0.9537', 'learning_rate': '3.02e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 192465, 'num_attended_tokens_seen': '3.371e+06', 'entropy': '0.05786', 'mean_token_accuracy': '0.9744', 'epoch': '1.879'}
+
+ 94%|█████████▍| 105/112 [06:30<00:24,  3.50s/it]
+ 95%|█████████▍| 106/112 [06:34<00:20,  3.48s/it]
+                                                 
+{'loss': '0.06081', 'grad_norm': '0.5003', 'learning_rate': '2.315e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 194301, 'num_attended_tokens_seen': '3.403e+06', 'entropy': '0.0575', 'mean_token_accuracy': '0.9695', 'epoch': '1.897'}
+
+ 95%|█████████▍| 106/112 [06:34<00:20,  3.48s/it]
+ 96%|█████████▌| 107/112 [06:37<00:17,  3.46s/it]
+                                                 
+{'loss': '0.05723', 'grad_norm': '0.1476', 'learning_rate': '1.703e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 196110, 'num_attended_tokens_seen': '3.436e+06', 'entropy': '0.05791', 'mean_token_accuracy': '0.9701', 'epoch': '1.915'}
+
+ 96%|█████████▌| 107/112 [06:37<00:17,  3.46s/it]
+ 96%|█████████▋| 108/112 [06:41<00:13,  3.42s/it]
+                                                 
+{'loss': '0.05148', 'grad_norm': '0.1977', 'learning_rate': '1.183e-06', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 197649, 'num_attended_tokens_seen': '3.468e+06', 'entropy': '0.05721', 'mean_token_accuracy': '0.9747', 'epoch': '1.933'}
+
+ 96%|█████████▋| 108/112 [06:41<00:13,  3.42s/it]
+ 97%|█████████▋| 109/112 [06:44<00:10,  3.46s/it]
+                                                 
+{'loss': '0.05419', 'grad_norm': '0.1373', 'learning_rate': '7.579e-07', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 199737, 'num_attended_tokens_seen': '3.501e+06', 'entropy': '0.05862', 'mean_token_accuracy': '0.9722', 'epoch': '1.951'}
+
+ 97%|█████████▋| 109/112 [06:44<00:10,  3.46s/it]
+ 98%|█████████▊| 110/112 [06:47<00:06,  3.42s/it]
+                                                 
+{'loss': '0.05612', 'grad_norm': '0.1812', 'learning_rate': '4.266e-07', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 201258, 'num_attended_tokens_seen': '3.531e+06', 'entropy': '0.05766', 'mean_token_accuracy': '0.9671', 'epoch': '1.969'}
+
+ 98%|█████████▊| 110/112 [06:47<00:06,  3.42s/it]
+ 99%|█████████▉| 111/112 [06:51<00:03,  3.42s/it]
+                                                 
+{'loss': '0.05691', 'grad_norm': '0.1225', 'learning_rate': '1.897e-07', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 203067, 'num_attended_tokens_seen': '3.559e+06', 'entropy': '0.05586', 'mean_token_accuracy': '0.9718', 'epoch': '1.987'}
+
+ 99%|█████████▉| 111/112 [06:51<00:03,  3.42s/it]
+100%|██████████| 112/112 [06:54<00:00,  3.22s/it]
+                                                 
+{'loss': '0.05635', 'grad_norm': '0.4505', 'learning_rate': '4.743e-08', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 204336, 'num_attended_tokens_seen': '3.584e+06', 'entropy': '0.05803', 'mean_token_accuracy': '0.9732', 'epoch': '2'}
+
+100%|██████████| 112/112 [06:54<00:00,  3.22s/it][INFO|trainer.py:2957] 2026-12-06 23:43:36,389 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:2959] 2026-12-06 23:43:36,390 >>   Num examples = 10
+[INFO|trainer.py:2962] 2026-12-06 23:43:36,390 >>   Batch size = 1
+
+
+  0%|          | 0/10 [00:00<?, ?it/s][A
+
+ 20%|██        | 2/10 [00:00<00:00, 14.62it/s][A
+
+ 40%|████      | 4/10 [00:00<00:00,  9.21it/s][A
+
+ 60%|██████    | 6/10 [00:00<00:00,  8.16it/s][A
+
+ 70%|███████   | 7/10 [00:00<00:00,  7.64it/s][A
+
+ 80%|████████  | 8/10 [00:01<00:00,  7.25it/s][A
+
+ 90%|█████████ | 9/10 [00:01<00:00,  7.02it/s][A
+                                                 
+
+                                              
+[A{'eval_loss': '0.05954', 'eval_model_preparation_time': '0.0189', 'eval_runtime': '1.382', 'eval_samples_per_second': '7.235', 'eval_steps_per_second': '7.235', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 204336, 'eval_num_attended_tokens_seen': '3.584e+06', 'eval_entropy': '0.05905', 'eval_mean_token_accuracy': '0.9698', 'epoch': '2'}
+
+100%|██████████| 112/112 [06:55<00:00,  3.22s/it]
+
+100%|██████████| 10/10 [00:01<00:00,  7.02it/s][A
+
+                                               [A[INFO|tokenization_utils_base.py:3417] 2026-12-06 23:43:37,859 >> chat template saved in /mnt/halo/ckpt/gemma4-f2/checkpoint-112/chat_template.jinja
+[INFO|tokenization_utils_base.py:2154] 2026-12-06 23:43:37,860 >> tokenizer config file saved in /mnt/halo/ckpt/gemma4-f2/checkpoint-112/tokenizer_config.json
+[INFO|processing_utils.py:1257] 2026-12-06 23:43:38,153 >> chat template saved in /mnt/halo/ckpt/gemma4-f2/checkpoint-112/chat_template.jinja
+[INFO|processing_utils.py:1278] 2026-12-06 23:43:38,155 >> processor saved in /mnt/halo/ckpt/gemma4-f2/checkpoint-112/processor_config.json
+12/06/2026 23:43:38 - INFO - halo.checkpoint.parallel.adapters - Saved PEFT adapters to /mnt/halo/ckpt/gemma4-f2/checkpoint-112
+12/06/2026 23:43:38 - INFO - halo.checkpoint.parallel.sidecars - ✓ Persisted LR scheduler to /mnt/halo/ckpt/gemma4-f2/checkpoint-112
+[INFO|trainer.py:2003] 2026-12-06 23:43:38,523 >> 
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+
+                                                 
+{'train_runtime': '416.3', 'train_samples_per_second': '2.143', 'train_steps_per_second': '0.269', 'train_loss': '0.3102', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 204336, 'epoch': '2'}
+
+100%|██████████| 112/112 [06:56<00:00,  3.22s/it]
+100%|██████████| 112/112 [06:56<00:00,  3.72s/it]
+12/06/2026 23:43:38 - INFO - halo.trainers.distributed_trainer - ✓ Released 30 DeepEP layers, freed 0 buffers
+12/06/2026 23:43:38 - INFO - halo.entrypoints.script - SFT training completed successfully!

@@ -1,0 +1,214 @@
+{
+ "test_from": "2025-02-01",
+ "dev_from": "2024-01-01",
+ "splits": {
+  "train": {
+   "items": 6042,
+   "labels": {
+    "YES": 5112,
+    "NO": 930
+   },
+   "proceedings": {
+    "EXA": 4545,
+    "CAN": 226,
+    "OPP": 1271
+   },
+   "dates": [
+    "1987-05-08",
+    "2023-12-21"
+   ]
+  },
+  "dev": {
+   "items": 215,
+   "labels": {
+    "YES": 191,
+    "NO": 24
+   },
+   "proceedings": {
+    "EXA": 149,
+    "CAN": 13,
+    "OPP": 53
+   },
+   "dates": [
+    "2024-01-04",
+    "2025-01-31"
+   ]
+  },
+  "test": {
+   "items": 281,
+   "labels": {
+    "YES": 243,
+    "NO": 38
+   },
+   "proceedings": {
+    "EXA": 215,
+    "OPP": 48,
+    "CAN": 18
+   },
+   "dates": [
+    "2025-02-04",
+    "2026-11-10"
+   ]
+  }
+ },
+ "left_out": {
+  "no word mark on a side": 705,
+  "other grounds, 2(d) outcome not explicit": 554,
+  "duplicate party and mark pair": 603,
+  "inter partes NO without a no-confusion finding": 440,
+  "outcome not one label": 550,
+  "proceeding type": 6,
+  "dev: shares pair or party with a later split": 7,
+  "train: shares pair or party with a later split": 11
+ },
+ "sft_rows": 9762,
+ "sft_no_repeat": 5,
+ "tune_from": "2016-01-01",
+ "tune_train": 4768,
+ "tune_valid": 1227,
+ "tune_valid_no": 146,
+ "factor_rows": {
+  "factor1_YES": 2307,
+  "factor2_YES": 2131,
+  "factor1_NO": 179,
+  "factor2_NO": 89
+ },
+ "tune_factor_rows": 2956,
+ "q_balanced_train_rows": 18549,
+ "q_balanced_breakdown": {
+  "direct_YES": 5112,
+  "f1_YES": 2735,
+  "chain_f2_YES": 1791,
+  "chain_final_YES": 1409,
+  "f2_YES": 952,
+  "direct_NO": 4650,
+  "f1_NO": 879,
+  "chain_f2_NO": 218,
+  "chain_final_NO": 600,
+  "f2_NO": 203
+ },
+ "smpo_v3_train_rows": 14667,
+ "smpo_v3_breakdown": {
+  "chain_f2_NO": 218,
+  "chain_f2_YES": 403,
+  "chain_final_NO": 600,
+  "chain_final_YES": 600,
+  "direct_NO": 4650,
+  "direct_YES": 5112,
+  "f1_NO": 879,
+  "f1_YES": 1626,
+  "f2_NO": 203,
+  "f2_YES": 376
+ },
+ "smpo_v4": {
+  "cal1": {
+   "train_rows": 11933,
+   "tune_rows": 9366,
+   "breakdown": {
+    "chain_f2_NO": 132,
+    "chain_f2_YES": 112,
+    "chain_final_NO": 360,
+    "chain_final_YES": 360,
+    "direct_NO": 4650,
+    "direct_YES": 5112,
+    "f1_NO": 529,
+    "f1_YES": 450,
+    "f2_NO": 123,
+    "f2_YES": 105
+   }
+  },
+  "cal2": {
+   "train_rows": 9949,
+   "tune_rows": 8034,
+   "breakdown": {
+    "chain_f2_NO": 132,
+    "chain_f2_YES": 92,
+    "chain_final_NO": 360,
+    "chain_final_YES": 259,
+    "direct_NO": 4650,
+    "direct_YES": 3348,
+    "f1_NO": 529,
+    "f1_YES": 370,
+    "f2_NO": 123,
+    "f2_YES": 86
+   }
+  },
+  "sub": {
+   "train_rows": 5252,
+   "tune_rows": 4164,
+   "breakdown": {
+    "chain_f2_NO": 89,
+    "chain_f2_YES": 89,
+    "chain_final_NO": 240,
+    "chain_final_YES": 240,
+    "direct_NO": 1860,
+    "direct_YES": 1860,
+    "f1_NO": 354,
+    "f1_YES": 354,
+    "f2_NO": 83,
+    "f2_YES": 83
+   }
+  },
+  "v5_r10": {
+   "train_rows": 13562,
+   "tune_rows": 10486,
+   "breakdown": {
+    "chain_f2_NO": 218,
+    "chain_f2_YES": 218,
+    "chain_final_NO": 600,
+    "chain_final_YES": 600,
+    "direct_NO": 4650,
+    "direct_YES": 5112,
+    "f1_NO": 879,
+    "f1_YES": 879,
+    "f2_NO": 203,
+    "f2_YES": 203
+   }
+  },
+  "v5_r07": {
+   "train_rows": 14858,
+   "tune_rows": 11504,
+   "breakdown": {
+    "chain_f2_NO": 261,
+    "chain_f2_YES": 196,
+    "chain_final_NO": 720,
+    "chain_final_YES": 720,
+    "direct_NO": 5580,
+    "direct_YES": 5112,
+    "f1_NO": 1054,
+    "f1_YES": 790,
+    "f2_NO": 243,
+    "f2_YES": 182
+   }
+  },
+  "v5_r06": {
+   "train_rows": 16299,
+   "tune_rows": 12624,
+   "breakdown": {
+    "chain_f2_NO": 304,
+    "chain_f2_YES": 198,
+    "chain_final_NO": 840,
+    "chain_final_YES": 840,
+    "direct_NO": 6510,
+    "direct_YES": 5112,
+    "f1_NO": 1229,
+    "f1_YES": 799,
+    "f2_NO": 283,
+    "f2_YES": 184
+   }
+  }
+ },
+ "smpo_train_dupont_rows": 14858,
+ "smpo_train_dupont_breakdown": {
+  "chain_f2_NO": 261,
+  "chain_f2_YES": 196,
+  "chain_final_NO": 720,
+  "chain_final_YES": 720,
+  "direct_NO": 5580,
+  "direct_YES": 5112,
+  "f1_NO": 1054,
+  "f1_YES": 790,
+  "f2_NO": 243,
+  "f2_YES": 182
+ }
+}

@@ -1,0 +1,366 @@
+'rewards/chosen': '-0.3917', 'rewards/margins': '1.287', 'rewards/rejected': '-1.679', 'sft_loss/chosen': '0.04353', 'sft_loss/rejected': '0.1977', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.8791'}
+
+ 88%|████████▊ | 400/455 [12:09<01:30,  1.64s/it][INFO|trainer.py:2957] 2026-12-07 16:53:58,856 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:2959] 2026-12-07 16:53:58,856 >>   Num examples = 298
+[INFO|trainer.py:2962] 2026-12-07 16:53:58,856 >>   Batch size = 8
+
+
+  0%|          | 0/38 [00:00<?, ?it/s][A
+
+  5%|▌         | 2/38 [00:00<00:01, 18.00it/s][A
+
+ 11%|█         | 4/38 [00:00<00:03,  9.30it/s][A
+
+ 16%|█▌        | 6/38 [00:00<00:03,  8.97it/s][A
+
+ 21%|██        | 8/38 [00:00<00:03,  8.28it/s][A
+
+ 24%|██▎       | 9/38 [00:01<00:03,  8.08it/s][A
+
+ 26%|██▋       | 10/38 [00:01<00:03,  8.25it/s][A
+
+ 29%|██▉       | 11/38 [00:01<00:03,  8.15it/s][A
+
+ 32%|███▏      | 12/38 [00:01<00:03,  7.71it/s][A
+
+ 34%|███▍      | 13/38 [00:01<00:03,  7.57it/s][A
+
+ 37%|███▋      | 14/38 [00:01<00:03,  7.34it/s][A
+
+ 39%|███▉      | 15/38 [00:01<00:03,  7.20it/s][A
+
+ 42%|████▏     | 16/38 [00:02<00:03,  6.89it/s][A
+
+ 45%|████▍     | 17/38 [00:02<00:03,  6.94it/s][A
+
+ 47%|████▋     | 18/38 [00:02<00:02,  7.46it/s][A
+
+ 50%|█████     | 19/38 [00:02<00:02,  7.25it/s][A
+
+ 53%|█████▎    | 20/38 [00:02<00:02,  7.10it/s][A
+
+ 55%|█████▌    | 21/38 [00:02<00:02,  7.18it/s][A
+
+ 58%|█████▊    | 22/38 [00:02<00:02,  7.34it/s][A
+
+ 63%|██████▎   | 24/38 [00:03<00:01,  8.22it/s][A
+
+ 66%|██████▌   | 25/38 [00:03<00:01,  8.43it/s][A
+
+ 68%|██████▊   | 26/38 [00:03<00:01,  8.67it/s][A
+
+ 71%|███████   | 27/38 [00:03<00:01,  8.39it/s][A
+
+ 74%|███████▎  | 28/38 [00:03<00:01,  8.21it/s][A
+
+ 76%|███████▋  | 29/38 [00:03<00:01,  8.57it/s][A
+
+ 79%|███████▉  | 30/38 [00:03<00:00,  8.63it/s][A
+
+ 82%|████████▏ | 31/38 [00:03<00:00,  8.23it/s][A
+
+ 84%|████████▍ | 32/38 [00:03<00:00,  8.05it/s][A
+
+ 87%|████████▋ | 33/38 [00:04<00:00,  8.23it/s][A
+
+ 89%|████████▉ | 34/38 [00:04<00:00,  7.75it/s][A
+
+ 92%|█████████▏| 35/38 [00:04<00:00,  7.55it/s][A
+
+ 95%|█████████▍| 36/38 [00:04<00:00,  7.51it/s][A
+
+ 97%|█████████▋| 37/38 [00:04<00:00,  7.40it/s][A
+
+100%|██████████| 38/38 [00:04<00:00,  7.44it/s][A
+                                                 
+
+                                               
+[A{'eval_loss': '0.5153', 'eval_model_preparation_time': '0.0223', 'eval_runtime': '5.151', 'eval_samples_per_second': '57.85', 'eval_steps_per_second': '7.377', 'eval_logits/chosen': '-15.68', 'eval_logits/rejected': '-15.52', 'eval_logps/chosen': '-0.04659', 'eval_logps/rejected': '-0.1906', 'eval_rewards/accuracies': '0.7852', 'eval_rewards/chosen': '-0.4193', 'eval_rewards/margins': '1.296', 'eval_rewards/rejected': '-1.715', 'eval_sft_loss/chosen': '0.04659', 'eval_sft_loss/rejected': '0.2112', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.8791'}
+
+ 88%|████████▊ | 400/455 [12:14<01:30,  1.64s/it]
+
+100%|██████████| 38/38 [00:04<00:00,  7.44it/s][A
+
+                                               [A
+ 88%|████████▊ | 401/455 [12:16<02:53,  3.21s/it]
+ 88%|████████▊ | 402/455 [12:18<02:26,  2.76s/it]
+ 89%|████████▊ | 403/455 [12:20<02:13,  2.57s/it]
+ 89%|████████▉ | 404/455 [12:22<02:02,  2.39s/it]
+ 89%|████████▉ | 405/455 [12:23<01:51,  2.23s/it]
+                                                 
+{'loss': '0.4091', 'grad_norm': '3.489', 'learning_rate': '2.347e-06', 'logits/chosen': '-15.68', 'logits/rejected': '-15.5', 'logps/chosen': '-0.03668', 'logps/rejected': '-0.2012', 'rewards/accuracies': '0.8313', 'rewards/chosen': '-0.3301', 'rewards/margins': '1.481', 'rewards/rejected': '-1.811', 'sft_loss/chosen': '0.03668', 'sft_loss/rejected': '0.2263', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.8901'}
+
+ 89%|████████▉ | 405/455 [12:23<01:51,  2.23s/it]
+ 89%|████████▉ | 406/455 [12:25<01:40,  2.05s/it]
+ 89%|████████▉ | 407/455 [12:27<01:29,  1.87s/it]
+ 90%|████████▉ | 408/455 [12:28<01:24,  1.81s/it]
+ 90%|████████▉ | 409/455 [12:30<01:21,  1.76s/it]
+ 90%|█████████ | 410/455 [12:31<01:15,  1.68s/it]
+                                                 
+{'loss': '0.4788', 'grad_norm': '2.553', 'learning_rate': '1.914e-06', 'logits/chosen': '-15.63', 'logits/rejected': '-15.47', 'logps/chosen': '-0.04336', 'logps/rejected': '-0.1782', 'rewards/accuracies': '0.7937', 'rewards/chosen': '-0.3903', 'rewards/margins': '1.213', 'rewards/rejected': '-1.604', 'sft_loss/chosen': '0.04336', 'sft_loss/rejected': '0.1951', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.9011'}
+
+ 90%|█████████ | 410/455 [12:31<01:15,  1.68s/it]
+ 90%|█████████ | 411/455 [12:33<01:15,  1.72s/it]
+ 91%|█████████ | 412/455 [12:35<01:14,  1.74s/it]
+ 91%|█████████ | 413/455 [12:37<01:13,  1.74s/it]
+ 91%|█████████ | 414/455 [12:38<01:09,  1.69s/it]
+ 91%|█████████ | 415/455 [12:40<01:06,  1.67s/it]
+                                                 
+{'loss': '0.5129', 'grad_norm': '3.961', 'learning_rate': '1.523e-06', 'logits/chosen': '-15.54', 'logits/rejected': '-15.4', 'logps/chosen': '-0.04703', 'logps/rejected': '-0.1922', 'rewards/accuracies': '0.8063', 'rewards/chosen': '-0.4233', 'rewards/margins': '1.306', 'rewards/rejected': '-1.73', 'sft_loss/chosen': '0.04703', 'sft_loss/rejected': '0.2188', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.9121'}
+
+ 91%|█████████ | 415/455 [12:40<01:06,  1.67s/it]
+ 91%|█████████▏| 416/455 [12:42<01:05,  1.68s/it]
+ 92%|█████████▏| 417/455 [12:44<01:06,  1.75s/it]
+ 92%|█████████▏| 418/455 [12:45<01:02,  1.70s/it]
+ 92%|█████████▏| 419/455 [12:47<01:00,  1.69s/it]
+ 92%|█████████▏| 420/455 [12:48<00:57,  1.65s/it]
+                                                 
+{'loss': '0.4588', 'grad_norm': '2.724', 'learning_rate': '1.176e-06', 'logits/chosen': '-15.61', 'logits/rejected': '-15.46', 'logps/chosen': '-0.04161', 'logps/rejected': '-0.1973', 'rewards/accuracies': '0.85', 'rewards/chosen': '-0.3745', 'rewards/margins': '1.401', 'rewards/rejected': '-1.775', 'sft_loss/chosen': '0.04161', 'sft_loss/rejected': '0.2297', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.9231'}
+
+ 92%|█████████▏| 420/455 [12:48<00:57,  1.65s/it]
+ 93%|█████████▎| 421/455 [12:50<00:55,  1.65s/it]
+ 93%|█████████▎| 422/455 [12:52<00:54,  1.66s/it]
+ 93%|█████████▎| 423/455 [12:53<00:54,  1.71s/it]
+ 93%|█████████▎| 424/455 [12:56<00:56,  1.82s/it]
+ 93%|█████████▎| 425/455 [12:57<00:52,  1.74s/it]
+                                                 
+{'loss': '0.4521', 'grad_norm': '2.585', 'learning_rate': '8.735e-07', 'logits/chosen': '-15.66', 'logits/rejected': '-15.47', 'logps/chosen': '-0.04105', 'logps/rejected': '-0.202', 'rewards/accuracies': '0.825', 'rewards/chosen': '-0.3695', 'rewards/margins': '1.449', 'rewards/rejected': '-1.818', 'sft_loss/chosen': '0.04105', 'sft_loss/rejected': '0.2339', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.9341'}
+
+ 93%|█████████▎| 425/455 [12:57<00:52,  1.74s/it]
+ 94%|█████████▎| 426/455 [12:59<00:51,  1.78s/it]
+ 94%|█████████▍| 427/455 [13:01<00:50,  1.80s/it]
+ 94%|█████████▍| 428/455 [13:03<00:50,  1.86s/it]
+ 94%|█████████▍| 429/455 [13:05<00:47,  1.84s/it]
+ 95%|█████████▍| 430/455 [13:06<00:45,  1.82s/it]
+                                                 
+{'loss': '0.4595', 'grad_norm': '4.17', 'learning_rate': '6.152e-07', 'logits/chosen': '-15.72', 'logits/rejected': '-15.53', 'logps/chosen': '-0.04185', 'logps/rejected': '-0.2017', 'rewards/accuracies': '0.8187', 'rewards/chosen': '-0.3767', 'rewards/margins': '1.439', 'rewards/rejected': '-1.815', 'sft_loss/chosen': '0.04185', 'sft_loss/rejected': '0.2327', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.9451'}
+
+ 95%|█████████▍| 430/455 [13:06<00:45,  1.82s/it]
+ 95%|█████████▍| 431/455 [13:08<00:41,  1.75s/it]
+ 95%|█████████▍| 432/455 [13:09<00:38,  1.65s/it]
+ 95%|█████████▌| 433/455 [13:11<00:37,  1.69s/it]
+ 95%|█████████▌| 434/455 [13:13<00:34,  1.66s/it]
+ 96%|█████████▌| 435/455 [13:15<00:34,  1.73s/it]
+                                                 
+{'loss': '0.4696', 'grad_norm': '4.403', 'learning_rate': '4.018e-07', 'logits/chosen': '-15.6', 'logits/rejected': '-15.47', 'logps/chosen': '-0.04273', 'logps/rejected': '-0.1976', 'rewards/accuracies': '0.8125', 'rewards/chosen': '-0.3846', 'rewards/margins': '1.394', 'rewards/rejected': '-1.778', 'sft_loss/chosen': '0.04273', 'sft_loss/rejected': '0.2203', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.956'}
+
+ 96%|█████████▌| 435/455 [13:15<00:34,  1.73s/it]
+ 96%|█████████▌| 436/455 [13:16<00:32,  1.71s/it]
+ 96%|█████████▌| 437/455 [13:18<00:30,  1.69s/it]
+ 96%|█████████▋| 438/455 [13:20<00:28,  1.68s/it]
+ 96%|█████████▋| 439/455 [13:21<00:26,  1.66s/it]
+ 97%|█████████▋| 440/455 [13:23<00:25,  1.67s/it]
+                                                 
+{'loss': '0.4649', 'grad_norm': '2.895', 'learning_rate': '2.334e-07', 'logits/chosen': '-15.53', 'logits/rejected': '-15.4', 'logps/chosen': '-0.04205', 'logps/rejected': '-0.1847', 'rewards/accuracies': '0.7875', 'rewards/chosen': '-0.3785', 'rewards/margins': '1.284', 'rewards/rejected': '-1.663', 'sft_loss/chosen': '0.04205', 'sft_loss/rejected': '0.2042', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.967'}
+
+ 97%|█████████▋| 440/455 [13:23<00:25,  1.67s/it]
+ 97%|█████████▋| 441/455 [13:25<00:24,  1.75s/it]
+ 97%|█████████▋| 442/455 [13:26<00:22,  1.70s/it]
+ 97%|█████████▋| 443/455 [13:28<00:20,  1.70s/it]
+ 98%|█████████▊| 444/455 [13:30<00:18,  1.67s/it]
+ 98%|█████████▊| 445/455 [13:31<00:16,  1.64s/it]
+                                                 
+{'loss': '0.4372', 'grad_norm': '3.603', 'learning_rate': '1.104e-07', 'logits/chosen': '-15.59', 'logits/rejected': '-15.43', 'logps/chosen': '-0.03939', 'logps/rejected': '-0.1904', 'rewards/accuracies': '0.825', 'rewards/chosen': '-0.3545', 'rewards/margins': '1.359', 'rewards/rejected': '-1.713', 'sft_loss/chosen': '0.03939', 'sft_loss/rejected': '0.2096', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.978'}
+
+ 98%|█████████▊| 445/455 [13:31<00:16,  1.64s/it]
+ 98%|█████████▊| 446/455 [13:33<00:15,  1.67s/it]
+ 98%|█████████▊| 447/455 [13:35<00:13,  1.70s/it]
+ 98%|█████████▊| 448/455 [13:36<00:11,  1.67s/it]
+ 99%|█████████▊| 449/455 [13:38<00:09,  1.64s/it]
+ 99%|█████████▉| 450/455 [13:40<00:08,  1.69s/it]
+                                                 
+{'loss': '0.5384', 'grad_norm': '3.225', 'learning_rate': '3.285e-08', 'logits/chosen': '-15.57', 'logits/rejected': '-15.4', 'logps/chosen': '-0.04956', 'logps/rejected': '-0.1843', 'rewards/accuracies': '0.7625', 'rewards/chosen': '-0.4461', 'rewards/margins': '1.213', 'rewards/rejected': '-1.659', 'sft_loss/chosen': '0.04956', 'sft_loss/rejected': '0.2051', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.989'}
+
+ 99%|█████████▉| 450/455 [13:40<00:08,  1.69s/it][INFO|trainer.py:2957] 2026-12-07 16:55:29,708 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:2959] 2026-12-07 16:55:29,708 >>   Num examples = 298
+[INFO|trainer.py:2962] 2026-12-07 16:55:29,708 >>   Batch size = 8
+
+
+  0%|          | 0/38 [00:00<?, ?it/s][A
+
+  5%|▌         | 2/38 [00:00<00:01, 18.23it/s][A
+
+ 11%|█         | 4/38 [00:00<00:03,  9.33it/s][A
+
+ 16%|█▌        | 6/38 [00:00<00:03,  8.99it/s][A
+
+ 21%|██        | 8/38 [00:00<00:03,  8.34it/s][A
+
+ 24%|██▎       | 9/38 [00:01<00:03,  8.12it/s][A
+
+ 26%|██▋       | 10/38 [00:01<00:03,  8.30it/s][A
+
+ 29%|██▉       | 11/38 [00:01<00:03,  8.19it/s][A
+
+ 32%|███▏      | 12/38 [00:01<00:03,  7.75it/s][A
+
+ 34%|███▍      | 13/38 [00:01<00:03,  7.61it/s][A
+
+ 37%|███▋      | 14/38 [00:01<00:03,  7.33it/s][A
+
+ 39%|███▉      | 15/38 [00:01<00:03,  7.16it/s][A
+
+ 42%|████▏     | 16/38 [00:02<00:03,  6.86it/s][A
+
+ 45%|████▍     | 17/38 [00:02<00:03,  6.92it/s][A
+
+ 47%|████▋     | 18/38 [00:02<00:02,  7.42it/s][A
+
+ 50%|█████     | 19/38 [00:02<00:02,  7.19it/s][A
+
+ 53%|█████▎    | 20/38 [00:02<00:02,  7.10it/s][A
+
+ 55%|█████▌    | 21/38 [00:02<00:02,  7.18it/s][A
+
+ 58%|█████▊    | 22/38 [00:02<00:02,  7.30it/s][A
+
+ 63%|██████▎   | 24/38 [00:03<00:01,  8.27it/s][A
+
+ 66%|██████▌   | 25/38 [00:03<00:01,  8.37it/s][A
+
+ 71%|███████   | 27/38 [00:03<00:01,  8.50it/s][A
+
+ 74%|███████▎  | 28/38 [00:03<00:01,  8.30it/s][A
+
+ 76%|███████▋  | 29/38 [00:03<00:01,  8.61it/s][A
+
+ 79%|███████▉  | 30/38 [00:03<00:00,  8.65it/s][A
+
+ 82%|████████▏ | 31/38 [00:03<00:00,  8.26it/s][A
+
+ 84%|████████▍ | 32/38 [00:03<00:00,  8.10it/s][A
+
+ 87%|████████▋ | 33/38 [00:04<00:00,  8.25it/s][A
+
+ 89%|████████▉ | 34/38 [00:04<00:00,  7.75it/s][A
+
+ 92%|█████████▏| 35/38 [00:04<00:00,  7.58it/s][A
+
+ 95%|█████████▍| 36/38 [00:04<00:00,  7.52it/s][A
+
+ 97%|█████████▋| 37/38 [00:04<00:00,  7.38it/s][A
+
+100%|██████████| 38/38 [00:04<00:00,  7.47it/s][A
+                                                 
+
+                                               
+[A{'eval_loss': '0.5146', 'eval_model_preparation_time': '0.0223', 'eval_runtime': '5.165', 'eval_samples_per_second': '57.7', 'eval_steps_per_second': '7.357', 'eval_logits/chosen': '-15.65', 'eval_logits/rejected': '-15.49', 'eval_logps/chosen': '-0.04646', 'eval_logps/rejected': '-0.1921', 'eval_rewards/accuracies': '0.7785', 'eval_rewards/chosen': '-0.4182', 'eval_rewards/margins': '1.311', 'eval_rewards/rejected': '-1.729', 'eval_sft_loss/chosen': '0.04646', 'eval_sft_loss/rejected': '0.2132', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.989'}
+
+ 99%|█████████▉| 450/455 [13:45<00:08,  1.69s/it]
+
+100%|██████████| 38/38 [00:04<00:00,  7.47it/s][A
+
+                                               [A
+ 99%|█████████▉| 451/455 [13:47<00:12,  3.23s/it]
+ 99%|█████████▉| 452/455 [13:48<00:08,  2.77s/it]
+100%|█████████▉| 453/455 [13:50<00:04,  2.46s/it]
+100%|█████████▉| 454/455 [13:52<00:02,  2.22s/it]
+100%|██████████| 455/455 [13:53<00:00,  2.07s/it]
+                                                 
+{'loss': '0.4439', 'grad_norm': '3.45', 'learning_rate': '9.128e-10', 'logits/chosen': '-15.64', 'logits/rejected': '-15.47', 'logps/chosen': '-0.04022', 'logps/rejected': '-0.1999', 'rewards/accuracies': '0.8375', 'rewards/chosen': '-0.362', 'rewards/margins': '1.437', 'rewards/rejected': '-1.799', 'sft_loss/chosen': '0.04022', 'sft_loss/rejected': '0.2295', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '1'}
+
+100%|██████████| 455/455 [13:53<00:00,  2.07s/it][INFO|trainer.py:2957] 2026-12-07 16:55:43,365 >> 
+***** Running Evaluation *****
+[INFO|trainer.py:2959] 2026-12-07 16:55:43,365 >>   Num examples = 298
+[INFO|trainer.py:2962] 2026-12-07 16:55:43,365 >>   Batch size = 8
+
+
+  0%|          | 0/38 [00:00<?, ?it/s][A
+
+  5%|▌         | 2/38 [00:00<00:02, 17.53it/s][A
+
+ 11%|█         | 4/38 [00:00<00:03,  9.28it/s][A
+
+ 16%|█▌        | 6/38 [00:00<00:03,  8.93it/s][A
+
+ 21%|██        | 8/38 [00:00<00:03,  8.24it/s][A
+
+ 24%|██▎       | 9/38 [00:01<00:03,  8.06it/s][A
+
+ 26%|██▋       | 10/38 [00:01<00:03,  8.24it/s][A
+
+ 29%|██▉       | 11/38 [00:01<00:03,  8.13it/s][A
+
+ 32%|███▏      | 12/38 [00:01<00:03,  7.71it/s][A
+
+ 34%|███▍      | 13/38 [00:01<00:03,  7.56it/s][A
+
+ 37%|███▋      | 14/38 [00:01<00:03,  7.33it/s][A
+
+ 39%|███▉      | 15/38 [00:01<00:03,  7.15it/s][A
+
+ 42%|████▏     | 16/38 [00:02<00:03,  6.85it/s][A
+
+ 45%|████▍     | 17/38 [00:02<00:03,  6.92it/s][A
+
+ 47%|████▋     | 18/38 [00:02<00:02,  7.43it/s][A
+
+ 50%|█████     | 19/38 [00:02<00:02,  7.22it/s][A
+
+ 53%|█████▎    | 20/38 [00:02<00:02,  7.09it/s][A
+
+ 55%|█████▌    | 21/38 [00:02<00:02,  7.18it/s][A
+
+ 58%|█████▊    | 22/38 [00:02<00:02,  7.33it/s][A
+
+ 61%|██████    | 23/38 [00:02<00:01,  7.96it/s][A
+
+ 63%|██████▎   | 24/38 [00:03<00:01,  8.28it/s][A
+
+ 66%|██████▌   | 25/38 [00:03<00:01,  8.52it/s][A
+
+ 68%|██████▊   | 26/38 [00:03<00:01,  8.88it/s][A
+
+ 71%|███████   | 27/38 [00:03<00:01,  8.50it/s][A
+
+ 74%|███████▎  | 28/38 [00:03<00:01,  8.23it/s][A
+
+ 76%|███████▋  | 29/38 [00:03<00:01,  8.63it/s][A
+
+ 79%|███████▉  | 30/38 [00:03<00:00,  8.64it/s][A
+
+ 82%|████████▏ | 31/38 [00:03<00:00,  8.15it/s][A
+
+ 84%|████████▍ | 32/38 [00:04<00:00,  7.98it/s][A
+
+ 87%|████████▋ | 33/38 [00:04<00:00,  8.22it/s][A
+
+ 89%|████████▉ | 34/38 [00:04<00:00,  7.72it/s][A
+
+ 92%|█████████▏| 35/38 [00:04<00:00,  7.57it/s][A
+
+ 95%|█████████▍| 36/38 [00:04<00:00,  7.52it/s][A
+
+ 97%|█████████▋| 37/38 [00:04<00:00,  7.41it/s][A
+
+100%|██████████| 38/38 [00:04<00:00,  7.45it/s][A
+                                                 
+
+                                               
+[A{'eval_loss': '0.5075', 'eval_model_preparation_time': '0.0223', 'eval_runtime': '5.147', 'eval_samples_per_second': '57.9', 'eval_steps_per_second': '7.383', 'eval_logits/chosen': '-15.69', 'eval_logits/rejected': '-15.54', 'eval_logps/chosen': '-0.04572', 'eval_logps/rejected': '-0.1918', 'eval_rewards/accuracies': '0.7685', 'eval_rewards/chosen': '-0.4115', 'eval_rewards/margins': '1.315', 'eval_rewards/rejected': '-1.726', 'eval_sft_loss/chosen': '0.04572', 'eval_sft_loss/rejected': '0.213', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '1'}
+
+100%|██████████| 455/455 [13:59<00:00,  2.07s/it]
+
+100%|██████████| 38/38 [00:04<00:00,  7.45it/s][A
+
+                                               [A[INFO|tokenization_utils_base.py:3417] 2026-12-07 16:55:48,617 >> chat template saved in /mnt/halo/ckpt/gemma4-smpo-dupont/checkpoint-455/chat_template.jinja
+[INFO|tokenization_utils_base.py:2154] 2026-12-07 16:55:48,619 >> tokenizer config file saved in /mnt/halo/ckpt/gemma4-smpo-dupont/checkpoint-455/tokenizer_config.json
+[INFO|processing_utils.py:1257] 2026-12-07 16:55:48,873 >> chat template saved in /mnt/halo/ckpt/gemma4-smpo-dupont/checkpoint-455/chat_template.jinja
+[INFO|processing_utils.py:1278] 2026-12-07 16:55:48,875 >> processor saved in /mnt/halo/ckpt/gemma4-smpo-dupont/checkpoint-455/processor_config.json
+12/07/2026 16:55:49 - INFO - halo.checkpoint.parallel.adapters - Saved PEFT adapters to /mnt/halo/ckpt/gemma4-smpo-dupont/checkpoint-455
+12/07/2026 16:55:49 - INFO - halo.checkpoint.parallel.sidecars - ✓ Persisted LR scheduler to /mnt/halo/ckpt/gemma4-smpo-dupont/checkpoint-455
+[INFO|trainer.py:2003] 2026-12-07 16:55:49,406 >> 
+
+Training completed. Do not forget to share your model on huggingface.co/models =)
+
+
+
+                                                 
+{'train_runtime': '840', 'train_samples_per_second': '17.33', 'train_steps_per_second': '0.542', 'train_loss': '1.598', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '1'}
+
+100%|██████████| 455/455 [13:59<00:00,  2.07s/it]
+100%|██████████| 455/455 [13:59<00:00,  1.85s/it]
+12/07/2026 16:55:49 - INFO - halo.trainers.distributed_trainer - ✓ Released 30 DeepEP layers, freed 0 buffers
+12/07/2026 16:55:49 - INFO - halo.entrypoints.script - SMPO training completed successfully!

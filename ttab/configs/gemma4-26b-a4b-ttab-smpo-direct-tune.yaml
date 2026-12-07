@@ -1,0 +1,66 @@
+# Gemma 4 26B-A4B: Halo SMPO (reference-free sigmoid log-odds loss) on direct TTAB pairs (tune_train), 1x H200.
+# Direct contrastive loss on log P(YES) - log P(NO) without reference logit bias; beta=9.0 offsets the 9-token
+# mean-logprob divisor so beta*(chosen_logps - rejected_logps) matches exact 1.0 log-odds at eval time.
+
+# --- Model ---
+model_name_or_path: google/gemma-4-26B-A4B-it
+moe_balancing: none
+attn_implementation: sdpa
+
+# --- LoRA (attention + all 30 dense per-layer MLPs; experts stay frozen) ---
+use_peft: true
+lora_r: 32
+lora_alpha: 64
+lora_dropout: 0.0
+lora_target_modules:
+- q_proj
+- k_proj
+- v_proj
+- o_proj
+- mlp.gate_proj
+- mlp.up_proj
+- mlp.down_proj
+
+# --- Dataset ---
+dataset: ./ttab/data/smpo_tune_direct.jsonl
+test_size: 0.02
+chat_template: ttab/configs/gemma4-thinking-off-sft.jinja
+force_chat_template: true
+pad_token: <pad>
+
+# --- SMPO Objective ---
+beta: 9.0
+target_margin: 0.0
+use_margin_schedule: false
+loss_type: sigmoid
+chosen_sft_ratio: 1.0
+lower_clip_percentile: null
+min_log_prob: -4.0
+
+# --- Sequence Lengths ---
+max_length: 1536
+max_prompt_length: 1472
+max_completion_length: 64
+
+# --- Training ---
+per_device_train_batch_size: 4
+per_device_eval_batch_size: 4
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+num_train_epochs: 1.0
+learning_rate: 5.0e-05
+weight_decay: 0.01
+lr_scheduler_type: cosine
+warmup_steps: 15
+seed: 42
+
+# --- Checkpointing, eval, logging ---
+output_dir: checkpoints/gemma4-26b-a4b-ttab-smpo-direct
+save_strategy: epoch
+save_only_model: true
+save_total_limit: 2
+eval_strategy: steps
+eval_steps: 40
+logging_steps: 5
+report_to: none
+dataloader_num_workers: 2

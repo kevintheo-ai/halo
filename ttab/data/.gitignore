@@ -1,0 +1,21 @@
+# Training rows go to the Hugging Face dataset, not the repository: python ttab/build_data.py rebuilds them.
+train.jsonl
+sft_train.jsonl
+sft_train_subsampled.jsonl
+sft_tune.jsonl
+sft_train_factors.jsonl
+sft_tune_factors.jsonl
+sft_tune_v2.jsonl
+sft_train_v2.jsonl
+smpo_tune_direct.jsonl
+smpo_tune_plain.jsonl
+smpo_train_plain.jsonl
+smpo_tune_proc.jsonl
+smpo_train_proc.jsonl
+smpo_v3_tune_direct_proc.jsonl
+smpo_v3_tune_plain.jsonl
+smpo_v3_tune_proc.jsonl
+smpo_v3_train_plain.jsonl
+smpo_v3_train_proc.jsonl
+smpo_v4_*.jsonl
+smpo_train_dupont.jsonl

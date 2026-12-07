@@ -7,7 +7,7 @@
 # are. Section 7 also says which submission is judged.
 #
 # You submit by pushing your final code, with this file filled in, to your public fork before the cutoff,
-# Dec 10, 11:59 PM CET. Pull requests are not submissions, and nothing replies when you push. The judges
+# Dec 13, 11:59 PM PT (Dec 14, 7:59 AM UTC). Pull requests are not submissions, and nothing replies when you push. The judges
 # rerun and measure your submission after the cutoff.
 #
 # Nothing checks this file before then. Keep to the fields below and to the type of each value: a key this
@@ -23,23 +23,23 @@ schema: 1
 #   optimization    opt-<model>   make Halo train that model faster or with less memory
 #   post-training   ft-<model>    post-train that model with Halo so it gets better at something useful
 # The models: gpt-oss, gemma, mistral, inkling, nemotron, hf, meta.
-track: ""
+track: "ft-gemma"
 
 # Best-use tracks this project also enters, one per partner platform you used:
 #   modal, baseten, nebius (Token Factory), openrouter, firecrawl, lovable, white-circle
 # They aren't separate projects. Each is judged on its own.
-partner_tracks: []
+partner_tracks: ["modal"]
 
 # One line naming what you did, for example "Fused MoE router removes two host syncs per layer".
-title: ""
+title: "Post-trained Gemma 4 26B-A4B with Halo SMPO, dense-MLP LoRA and DuPont factor marginalization for TTAB Section 2(d) confusion"
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: ""
+description: "We post-trained google/gemma-4-26B-A4B-it with Halo SMPO on one H200 using LoRA (r=32, alpha=64) on language-model attention (q/k/v/o) and all 30 dense per-layer MLPs (mlp.gate_proj, mlp.up_proj, mlp.down_proj), keeping the 128 routed experts and router frozen. The task is to read the proceeding type and two trademarks with their goods and services and answer YES or NO: did the USPTO Trademark Trial and Appeal Board (TTAB) find a likelihood of confusion under Lanham Act Section 2(d)? All labels and 4,706 DuPont Factor 1 (mark similarity) and Factor 2 (goods relatedness) verdicts are extracted strictly by fixed rules from public-domain USPTO decisions (zero LLM-generated text or labels) and combined into 14,858 SMPO preference pairs across direct verdicts, factor verdicts, and 3-turn Factor 1 -> Factor 2 -> Verdict chains. Evaluation runs deterministically with zero sampling by blending the direct Section 2(d) log-odds with exact 4-path Law-of-Total-Probability marginalization over Factors 1 and 2. On 281 fresh post-cutoff decisions (2025-02-04 to 2026-11-10), balanced accuracy rises from 0.5226 to 0.6849 (+0.1623), AUROC from 0.6073 to 0.7507 (+0.1434), and MCC from 0.0533 to 0.2673, while preserving general benchmarks (MMLU 0.8567 -> 0.8500, GSM8K 0.95 -> 0.95). Code is in ttab/ and config is ttab/configs/gemma4-26b-a4b-ttab-smpo-dupont.yaml."
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
 # and the submitted commit is your submission.
-base_commit: ""
+base_commit: "37fee13fca39a47b7ee4d3b357ec468f66b514ff"
 
 # ------------------------------------------------------------------------------------------------------------
 # 2. How we run it                                                                              (every track)
@@ -54,11 +54,11 @@ base_commit: ""
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: ""       # ONE command that reproduces your result
-  config: ""        # path of the configuration it uses, if any
+  command: "python ttab/run_eval.py --model google/gemma-4-26B-A4B-it --adapter kevintheo-ai/gemma-4-26b-a4b-ttab-2d-lora --proceeding --mode=blend --seed 1 --seed 2 --seed 3"       # ONE command that reproduces your result
+  config: "ttab/configs/gemma4-26b-a4b-ttab-smpo-dupont.yaml"        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
-  hardware: ""      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: null     # how long the command takes on that hardware
+  hardware: "H200"      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
+  minutes: 7.4      # how long the command takes on that hardware
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -68,18 +68,31 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: ""        # what you measured, for example "tokens per second per GPU" or "task success"
-  unit: ""
-  baseline: null    # headline number WITHOUT your change (base commit, or the base model)
-  value: null       # the same WITH it
-  repeats: null     # how many times you measured each side. At least 3.
-  seed: null
-  conditions: ""    # anything else that fixes the measurement: batch size, context length, sampling settings
+  metric: "balanced accuracy on 281 fresh TTAB Section 2(d) decisions (2025-02-04 to 2026-11-10)"        # what you measured, for example "tokens per second per GPU" or "task success"
+  unit: "fraction, 0 to 1"
+  baseline: 0.5226    # headline number WITHOUT your change (base commit, or the base model)
+  value: 0.6849       # the same WITH it
+  repeats: 3     # how many times you measured each side. At least 3.
+  seed: 42
+  conditions: "google/gemma-4-26B-A4B-it in bf16 on one H200, thinking off; proceeding-conditioned log-odds blend of direct P(YES)/(P(YES)+P(NO)) and exact 4-path DuPont Factor 1 & Factor 2 marginalization, YES at >= 0.5; no generation and no sampling, so eval seeds 1, 2 and 3 give identical scores; base = the same model and exact same eval command without --adapter; training seed 42"    # anything else that fixes the measurement: batch size, context length, sampling settings
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
-  points: []        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
+  points:           # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
+  - {label: "test, AUROC", baseline: 0.6073, value: 0.7507}
+  - {label: "test, MCC", baseline: 0.0533, value: 0.2673}
+  - {label: "test, macro-F1", baseline: 0.5239, value: 0.5912}
+  - {label: "test, accuracy", baseline: 0.8078, value: 0.7046}
+  - {label: "test, Brier score (lower is better)", baseline: 0.1828, value: 0.2041}
+  - {label: "test, expected calibration error (lower is better)", baseline: 0.1787, value: 0.1301}
+  - {label: "test, balanced accuracy, ex parte appeals (215 items, 20 NO)", baseline: 0.5064, value: 0.6141}
+  - {label: "test, balanced accuracy, oppositions (48 items, 15 NO)", baseline: 0.5545, value: 0.7182}
+  - {label: "test, balanced accuracy, cancellations (18 items, 3 NO)", baseline: 0.4667, value: 0.8333}
+  - {label: "dev (215 items, 2024-01-04 to 2025-01-31), balanced accuracy", baseline: 0.583, value: 0.6528}
+  - {label: "dev, AUROC", baseline: 0.6494, value: 0.7199}
+  - {label: "general check, MMLU accuracy (300 fixed questions)", baseline: 0.8567, value: 0.85}
+  - {label: "general check, GSM8K accuracy (100 fixed problems)", baseline: 0.95, value: 0.95}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -102,15 +115,15 @@ optimization:
 # 5. Post-training tracks                                                                         (ft-* only)
 # ------------------------------------------------------------------------------------------------------------
 finetune:
-  checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
+  checkpoint: "https://huggingface.co/kevintheo-ai/gemma-4-26b-a4b-ttab-2d-lora"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: ""            # path of the Halo config you trained with
-  command: ""           # the training command you ran. Its seed goes in result.seed.
-  dataset: ""           # where your FULL training dataset is, on HuggingFace
-  dataset_code: ""      # path of the code that generated it
+  recipe: "ttab/configs/gemma4-26b-a4b-ttab-smpo-dupont.yaml"            # path of the Halo config you trained with
+  command: "python scripts/training/preference/smpo.py ttab/configs/gemma4-26b-a4b-ttab-smpo-dupont.yaml --report_to=none"           # the training command you ran. Its seed goes in result.seed.
+  dataset: "https://huggingface.co/datasets/kevintheo-ai/ttab-2d-confusion"           # where your FULL training dataset is, on HuggingFace
+  dataset_code: "ttab/build_data.py"      # path of the code that generated it
   generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: ""      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
-  eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
+  eval_command: "python ttab/run_eval.py --model google/gemma-4-26B-A4B-it --adapter kevintheo-ai/gemma-4-26b-a4b-ttab-2d-lora --proceeding --mode=blend --seed 1 --seed 2 --seed 3"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_data: "ttab/data/test.jsonl (the same file as items/test.jsonl in https://huggingface.co/datasets/kevintheo-ai/ttab-2d-confusion)"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
   post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
 
@@ -120,8 +133,8 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: ""          # which partner platforms you used, and for what
-  url: ""           # where to look at what you built, for example a demo
+  used: "Modal (1x H200 GPUs running public.ecr.aws/whitecircle/halo:hopper-1.3.0 via ttab/modal_jobs.py): 5 base model comparisons, 34 tune_valid training/ablation runs (SFT, SMPO, DPO, DoRA, RAG, EP 128-expert LoRA), final SMPO training on full train (14.0 min), dev/test evaluations, general MMLU/GSM8K checks, and cold-cache tokenless clean-clone reproduction (7.4 min adapter + 3.3 min base)."          # which partner platforms you used, and for what
+  url: "https://huggingface.co/spaces/kevintheo-ai/ttab-2d-confusion-writeup"           # where to look at what you built, for example a demo
   video: ""
 
 # ------------------------------------------------------------------------------------------------------------
@@ -149,17 +162,25 @@ final_review: false
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
 trajectories: []
-builds_on: []       # anyone else's published work you reused. You only get credit for what you add on top.
-writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
+builds_on:
+- "google/gemma-4-26B-A4B-it (base model)"
+- "USPTO TTAB Reading Room e-FOIA public-domain trademark decisions"
+writeup: "https://huggingface.co/spaces/kevintheo-ai/ttab-2d-confusion-writeup"         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: []       # paths with logs, traces or profiles
-agents: []          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: ""           # free form: anything else the judges should know
-limitations: ""     # free form: where it does not help, what it costs, what you did not test
+artifacts: ["ttab/results/"]       # paths with logs, traces or profiles
+agents:             # coding agents used: - {name: "Claude Code", model: "..."}
+- {name: "Claude Code", model: "claude-opus-5-5"}
+- {name: "Claude Code headless (wrote initial Hugging Face cards from fact sheet)", model: "claude-sonnet-5-5"}
+- {name: "Codex CLI (code review)", model: "gpt-6.2-astra"}
+- {name: "GLM coding plan (code review)", model: "glm-5.4"}
+- {name: "Muse Code (code review)", model: "muse-spark-1.3"}
+- {name: "Antigravity (SMPO recipe, dense-MLP LoRA, DuPont factor rules and marginalization, ablations, final training and eval)", model: "Gemini 4"}
+notes: "The eval is deterministic: zero generation and zero sampling, so seeds 1, 2 and 3 give identical scores. All recipe and hyperparameter choices (SFT vs SMPO vs DPO, LoRA targets, factor ratios, learning rate and epochs) were selected strictly on tune_valid (1,227 items inside train) before touching test.jsonl; the final locked model was scored once on test.jsonl against the base model using the exact same eval command. Test decisions (2025-02-04 to 2026-11-10) postdate Gemma 4's January 2025 knowledge cutoff, with 0 exact and 0 near duplicates against train. All labels and 4,706 DuPont factor verdicts come strictly from fixed rules, with zero model-generated training text."           # free form: anything else the judges should know
+limitations: "The test split has 38 NO items (only 3 NO in cancellations), so balanced accuracy carries wide confidence intervals. Plain accuracy (0.8078 -> 0.7046) and Brier score (0.1828 -> 0.2041) are worse than the base model because the base model predicts YES on 91% of items on an 86%-YES test set, whereas balanced training trades majority accuracy for NO recall. MMLU drops slightly (0.8567 -> 0.8500) while GSM8K stays unchanged (0.95 -> 0.95). The model sees only proceeding type, marks, and goods/services and misses the evidentiary record; image-only marks and mixed outcomes are excluded. This is a research model and not legal advice."     # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
-extra: {}           # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}
+extra: {model: "google/gemma-4-26B-A4B-it"}  # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}
